@@ -16,11 +16,11 @@
 
 <div align="center">
 
-<a href="https://github.com/josephamuasi001/printflow"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E75B6,100:1E3A8A&height=130&text=PrintFlow&fontSize=34&fontColor=ffffff&fontAlignY=40&desc=Print%20shop%20app%3A%20orders%2C%20printing%2C%20MoMo&descSize=15&descAlignY=72" width="400" alt="🖨️ PrintFlow" /></a>
-<a href="https://github.com/josephamuasi001/ses27"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:DB2777&height=130&text=SES27&fontSize=34&fontColor=ffffff&fontAlignY=40&desc=Event%20sign-up%20%2B%20Mobile%20Money%20payments&descSize=15&descAlignY=72" width="400" alt="🎟️ SES27" /></a>
+<a href="https://github.com/josephamuasi001/printflow"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E75B6,100:1E3A8A&height=130&text=PrintFlow&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Print%20shop%20app%3A%20orders%2C%20printing%2C%20MoMo&descSize=30&descAlignY=70" width="400" alt="🖨️ PrintFlow" /></a>
+<a href="https://github.com/josephamuasi001/ses27"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:DB2777&height=130&text=SES27&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Event%20sign-up%20%2B%20Mobile%20Money%20payments&descSize=30&descAlignY=70" width="400" alt="🎟️ SES27" /></a>
 
-<a href="https://github.com/josephamuasi001/Ananse-----"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:15803D,100:3ECF8E&height=130&text=ANANSE&fontSize=34&fontColor=ffffff&fontAlignY=40&desc=AI%3A%20leaf%20photo%20%E2%86%92%20crop%20disease%20answer&descSize=15&descAlignY=72" width="400" alt="🌿 ANANSE" /></a>
-<a href="https://github.com/josephamuasi001/WInVote"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:EA580C,100:F59E0B&height=130&text=WInVote&fontSize=34&fontColor=ffffff&fontAlignY=40&desc=Voting%20for%20awards%20%26%20elections&descSize=15&descAlignY=72" width="400" alt="🗳️ WInVote" /></a>
+<a href="https://github.com/josephamuasi001/Ananse-----"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:15803D,100:3ECF8E&height=130&text=ANANSE&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=AI%3A%20leaf%20photo%20%E2%86%92%20crop%20disease%20answer&descSize=30&descAlignY=70" width="400" alt="🌿 ANANSE" /></a>
+<a href="https://github.com/josephamuasi001/WInVote"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:EA580C,100:F59E0B&height=130&text=WInVote&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Voting%20for%20awards%20and%20elections&descSize=30&descAlignY=70" width="400" alt="🗳️ WInVote" /></a>
 
 </div>
 
@@ -61,8 +61,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.shion.dev/api?username=josephamuasi001&show_icons=true&hide_border=true&count_private=true" height="150" alt="GitHub stats" />
-<img src="https://streak-stats.demolab.com/?user=josephamuasi001&hide_border=true" height="150" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=josephamuasi001&hide_border=true" alt="GitHub streak" />
 
 </div>
 
